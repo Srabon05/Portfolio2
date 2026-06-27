@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Srabonti Mondol | CSE Student Portfolio</title>
+    
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="nav" >
+        <a class="brand" href="#top" >SM</a>
+        <div class="nav-links" id="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" >
+        <div class="hero-content">
+          <p class="eyebrow">Computer Science & Engineering Student</p>
+          <h1 id="hero-title">Srabonti Mondol</h1>
+          <p class="hero-title">Aspiring Software Developer</p>
+          <p class="hero-copy">
+            Building thoughtful, reliable web and software solutions with a strong foundation in
+            programming, databases, and modern front-end development.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-visual" >
+          <img src="srabonti.jpg" alt="profile" />
+        </div>
+      </section>
+
+      <section class="section about" id="about" >
+        <div class="section-heading">
+          <p class="eyebrow">About Me</p>
+          <h2 id="about-title">Curious, focused, and ready to build.</h2>
+        </div>
+        <div class="about-grid">
+          <p>
+            I am Srabonti Mondol, a Computer Science and Engineering student with an interest in
+            software development, web technologies, and practical problem solving. I enjoy turning
+            ideas into clean, usable applications and improving my skills through academic and
+            project-based work.
+          </p>
+          <div class="about-stats" >
+            <div>
+              <strong>03</strong>
+              <span>Featured Projects</span>
+            </div>
+            <div>
+              <strong>09</strong>
+              <span>Technical Skills</span>
+            </div>
+            <div>
+              <strong>CSE</strong>
+              <span>Academic Focus</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2 id="skills-title">Technologies I work with</h2>
+        </div>
+        <div class="skill-list" aria-label="Technical skills">
+          <span>Java</span>
+          <span>C++</span>
+          <span>React</span>
+          <span>MySQL</span>
+          <span>PHP</span>
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>C</span>
+        </div>
+      </section>
+
+      <section class="section projects" id="projects" >
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2 id="projects-title">Selected academic and development work</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-icon">01</div>
+            <h3>School Management System</h3>
+            <p>
+              A structured system concept for managing student records, classes, staff information,
+              and administrative workflows with database-backed organization.
+            </p>
+            <span>PHP / MySQL / Web App</span>
+          </article>
+          <article class="project-card">
+            <div class="project-icon">02</div>
+            <h3>UNO Game</h3>
+            <p>
+              A programming project focused on game logic, turn handling, card rules, score
+              tracking, and an interactive player experience.
+            </p>
+            <span>Java / Logic Design</span>
+          </article>
+          <article class="project-card">
+            <div class="project-icon">03</div>
+            <h3>E-Weaste</h3>
+            <p>
+              A digital idea for improving electronic waste awareness, collection, and responsible
+              recycling through a simple user-friendly platform.
+            </p>
+            <span>React / JavaScript / MySQL</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section education" id="education" >
+        <div class="section-heading">
+          <p class="eyebrow">Education</p>
+          <h2 id="education-title">Academic background</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div>
+              <h3>B.Sc. in Computer Science and Engineering</h3>
+              <p>Currently studying core CSE topics including programming, databases, web development, and software design.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact" >
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let us connect</h2>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" placeholder="Write your message" required></textarea>
+          </label>
+          <button class="button primary" type="submit" name="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026 Srabonti Mondol. All rights reserved.</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

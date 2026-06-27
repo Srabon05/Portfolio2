@@ -1,0 +1,26 @@
+<svg width="720" height="760" viewBox="0 0 720 760" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Portfolio visual for Srabonti Mondol</title>
+  <desc id="desc">A clean professional profile illustration with code and interface elements.</desc>
+  <rect width="720" height="760" rx="22" fill="#F8FBFB"/>
+  <rect x="66" y="64" width="588" height="632" rx="18" fill="#FFFFFF" stroke="#DDE8E6" stroke-width="2"/>
+  <rect x="106" y="108" width="214" height="16" rx="8" fill="#0F766E"/>
+  <rect x="106" y="144" width="342" height="12" rx="6" fill="#DDE8E6"/>
+  <rect x="106" y="174" width="282" height="12" rx="6" fill="#E8EFEE"/>
+  <circle cx="360" cy="334" r="112" fill="#E9F6F4"/>
+  <circle cx="360" cy="294" r="58" fill="#0F766E"/>
+  <path d="M242 487C260 421 306 386 360 386C414 386 460 421 478 487C441 515 400 529 360 529C320 529 279 515 242 487Z" fill="#0B4F4A"/>
+  <rect x="108" y="574" width="504" height="76" rx="14" fill="#18202F"/>
+  <rect x="138" y="602" width="74" height="12" rx="6" fill="#EF7B45"/>
+  <rect x="232" y="602" width="112" height="12" rx="6" fill="#E9F6F4"/>
+  <rect x="364" y="602" width="84" height="12" rx="6" fill="#77C5BE"/>
+  <rect x="468" y="602" width="98" height="12" rx="6" fill="#E9F6F4"/>
+  <rect x="138" y="628" width="118" height="10" rx="5" fill="#77C5BE"/>
+  <rect x="276" y="628" width="74" height="10" rx="5" fill="#E9F6F4"/>
+  <rect x="370" y="628" width="154" height="10" rx="5" fill="#EF7B45"/>
+  <rect x="504" y="190" width="76" height="76" rx="16" fill="#F9EFEA" stroke="#F4C8B6" stroke-width="2"/>
+  <path d="M528 228H556M542 214V242" stroke="#EF7B45" stroke-width="8" stroke-linecap="round"/>
+  <rect x="138" y="238" width="78" height="78" rx="16" fill="#E9F6F4" stroke="#BFE4DF" stroke-width="2"/>
+  <path d="M164 278L176 290L196 264" stroke="#0F766E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="488" y="396" width="82" height="82" rx="16" fill="#F1F4FA" stroke="#D8DFEC" stroke-width="2"/>
+  <path d="M515 423H543M515 438H553M515 453H535" stroke="#18202F" stroke-width="7" stroke-linecap="round"/>
+</svg>
